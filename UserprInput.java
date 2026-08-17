@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Userprint1{
+public class UserprInput{
     public static void main(String[] args) {
         Scanner input = new Scanner (System.in);
         String name;
@@ -7,7 +7,7 @@ public class Userprint1{
         int number;
 
         // User Input
-        
+
         System.out.print("Enter your Name: ");
         name= input.nextLine();
         System.out.print("Enter any CGP: ");
